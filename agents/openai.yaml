@@ -1,0 +1,4 @@
+interface:
+  display_name: "MG video for codex"
+  short_description: "制作 MG 动画与口播包装，同时生成可播放成片和指定软件的可编辑剪辑工程。"
+  default_prompt: "用 $mg-video-for-codex 把这份口播做成 30 秒竖屏动画，交付 MP4 和 Final Cut Pro 可导入工程。"
